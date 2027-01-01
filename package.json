@@ -1,0 +1,43 @@
+{
+  "name": "dsh-media-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "DSH 纯净版 AI 绘图与视频插件：可接本地 ComfyUI 或任意云端图像/视频生成 API，支持模型发现与切换、侧边栏管理面板、固定风格提示词集；不含内置提示词和工作流。",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./engine": "./lib/media/engine.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./client": "./lib/client.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "engines": {
+    "node": ">=22.13",
+    "dsh": ">=0.4.0-rc.2 <0.5.0"
+  },
+  "files": [
+    "lib",
+    "skills",
+    "locale",
+    "cordis.patch.yml",
+    "README.md",
+    "icon.svg"
+  ],
+  "scripts": {
+    "test": "node test/engine.test.mjs"
+  },
+  "author": "herlzimay-sudo",
+  "license": "MIT"
+}
