@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "AI image & video (clean edition)",
+    "description": "Generic local ComfyUI and cloud image/video generation: manage connections, switch models and edit fixed-style prompt sets in the DSH sidebar; no bundled prompts or workflows."
+  }
+}
